@@ -1,46 +1,17 @@
 <!doctype html>
 <html lang="sv">
   <head>
-    <script>(function () {
-  var key = 'digvio-omladdad', done = false
-  function fail() {
-    if (done) return
-    done = true
-    var last = 0
-    try { last = Number(sessionStorage.getItem(key)); sessionStorage.setItem(key, Date.now()) } catch (e) { last = Date.now() }
-    if (Date.now() - last > 20000) return location.reload()
-    var show = function () {
-      document.body.innerHTML = '<div style="font:20px/1.5 Arial,sans-serif;text-align:center;padding:25vh 16px 0;color:#15181d"><p style="font-size:30px;font-weight:bold;margin:0">Sidan gick inte att hämta</p><p>Kolla nätet och försök igen.</p><button onclick="location.reload()" style="font:bold 20px Arial,sans-serif;background:#ffd100;border:0;border-radius:10px;padding:16px 28px;cursor:pointer">Försök igen</button></div>'
-    }
-    if (document.body) show(); else addEventListener('DOMContentLoaded', show)
-  }
-  addEventListener('error', function (event) {
-    var file = event.target
-    if (file && (file.tagName === 'SCRIPT' || file.tagName === 'LINK') && String(file.src || file.href).indexOf('/assets/') > 0) fail()
-  }, true)
-})()</script>
-
     <meta charset="UTF-8" />
-    <meta name="theme-color" content="#0b55b0" />
-    <link rel="icon" type="image/svg+xml" href="/Digvio/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Så hanterar Digvio det ni skriver in." />
-    <title>Säkerhet och personuppgifter – Digvio</title>
-    <!-- Mjuk övergång mellan sidorna. Måste stå här för att gälla från första bilden. -->
-    <style>@view-transition{navigation:auto}</style>
-    <!-- Hämtar nästa sida när man pekar på länken, så att den är klar vid klicket. -->
-    <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-    <script type="module" blocking="render" crossorigin src="/Digvio/assets/safety-C_Rs_I7N.js"></script>
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/mount-Bsl3Kyje.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/contact-DrN1vZ57.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/Site-499lS21U.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/file-text-1tq40k6p.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/mail-CZeF_g-h.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/trash-C__ElWpz.js">
-    <link rel="stylesheet" crossorigin href="/Digvio/assets/mount-BlVmzq_7.css">
-    <link rel="stylesheet" crossorigin href="/Digvio/assets/Site-BupoOdwN.css">
+    <title>Digvio har flyttat</title>
+    <link rel="canonical" href="https://digvio.vercel.app/sakerhet/" />
+    <script>
+      location.replace('https://digvio.vercel.app' + (location.pathname.replace(/^\/Digvio/i, '') || '/') + location.search + location.hash)
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://digvio.vercel.app/sakerhet/" /></noscript>
   </head>
-  <body>
-    <div id="root"></div>
+  <body style="font: 20px/1.5 Arial, sans-serif; text-align: center; padding: 25vh 16px 0; color: #15181d">
+    <p style="font-size: 30px; font-weight: bold; margin: 0">Digvio har flyttat</p>
+    <p><a href="https://digvio.vercel.app/sakerhet/" style="color: #0f2f6b">Till digvio.vercel.app</a></p>
   </body>
 </html>
