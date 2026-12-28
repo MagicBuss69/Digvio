@@ -1,0 +1,1 @@
+var e=`digvio.se@gmail.com`;export{e as t};
