@@ -1,6 +1,25 @@
 <!doctype html>
 <html lang="sv">
   <head>
+    <script>(function () {
+  var key = 'digvio-omladdad', done = false
+  function fail() {
+    if (done) return
+    done = true
+    var last = 0
+    try { last = Number(sessionStorage.getItem(key)); sessionStorage.setItem(key, Date.now()) } catch (e) { last = Date.now() }
+    if (Date.now() - last > 20000) return location.reload()
+    var show = function () {
+      document.body.innerHTML = '<div style="font:20px/1.5 Arial,sans-serif;text-align:center;padding:25vh 16px 0;color:#15181d"><p style="font-size:30px;font-weight:bold;margin:0">Sidan gick inte att hämta</p><p>Kolla nätet och försök igen.</p><button onclick="location.reload()" style="font:bold 20px Arial,sans-serif;background:#ffd100;border:0;border-radius:10px;padding:16px 28px;cursor:pointer">Försök igen</button></div>'
+    }
+    if (document.body) show(); else addEventListener('DOMContentLoaded', show)
+  }
+  addEventListener('error', function (event) {
+    var file = event.target
+    if (file && (file.tagName === 'SCRIPT' || file.tagName === 'LINK') && String(file.src || file.href).indexOf('/assets/') > 0) fail()
+  }, true)
+})()</script>
+
     <meta charset="UTF-8" />
     <meta name="theme-color" content="#0b55b0" />
     <link rel="icon" type="image/svg+xml" href="/Digvio/favicon.svg" />
@@ -14,22 +33,22 @@
     <style>@view-transition{navigation:auto}</style>
     <!-- Hämtar nästa sida när man pekar på länken, så att den är klar vid klicket. -->
     <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-    <script type="module" blocking="render" crossorigin src="/Digvio/assets/app-CY_Tcd3o.js"></script>
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/Logo-BFblKsGb.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/gmail-BWlZnGOU.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/seed-DS4Sv2OP.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/kommuner-BeNEX5sv.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/rotate-ccw-B1cDRUhF.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/x-oqBvdQMB.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/ClearSearch-CaxxbBRS.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/Choice-DoaVLWab.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/mail-A4WJcFGp.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/Dialog-QrDw1NjV.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/useCountTo-sjLWyJYp.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/file-text-BXL1Obhy.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/trash-DhbBPYx-.js">
-    <link rel="modulepreload" crossorigin href="/Digvio/assets/storage-CJhKlXmy.js">
-    <link rel="stylesheet" crossorigin href="/Digvio/assets/Logo-D421Rjbc.css">
+    <script type="module" blocking="render" crossorigin src="/Digvio/assets/app-Dk6-fsyV.js"></script>
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/mount-Du9GohXd.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/gmail-BNMc_FEa.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/seed-B7jK5_CC.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/kommuner-DvAOJy7d.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/rotate-ccw-BBOaND0T.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/x-CwWIzKRo.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/ClearSearch-DcI6QJ1Y.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/Choice-DwqNNto0.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/mail-RxbMyYlu.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/Dialog-BFTj1NOl.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/useCountTo-B5fG4VNO.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/file-text-D23QV5em.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/trash-DydRz5lW.js">
+    <link rel="modulepreload" crossorigin href="/Digvio/assets/storage-CKPxx1i2.js">
+    <link rel="stylesheet" crossorigin href="/Digvio/assets/mount-4VT93oMM.css">
   </head>
   <body>
     <div id="root"></div>
